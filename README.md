@@ -14,8 +14,8 @@ This project was built to demonstrate:
 ## Repository Details
 
 - GitHub Repository: `https://github.com/sagar-sharma98/user-management-system.git`
-- Frontend Demo URL: `Add deployed frontend URL here`
-- Backend API URL: `Add deployed backend URL here`
+- Frontend Demo URL: `https://user-management-system-dun-five.vercel.app`
+- Backend API URL: `https://user-management-system-m98f.onrender.com`
 - Demo Video Link: `Add Google Drive or YouTube unlisted link here`
 
 ## Features
@@ -299,8 +299,8 @@ After deployment, update these variables:
 Example:
 
 ```env
-CLIENT_URL=https://your-frontend-url.com
-VITE_API_URL=https://your-backend-url.com/api
+CLIENT_URL=https://user-management-system-dun-five.vercel.app
+VITE_API_URL=https://user-management-system-m98f.onrender.com/api
 ```
 
 ## Submission Checklist
